@@ -1,1 +1,1 @@
-# SQL-Retail-Sales-Analysis-Projec
+# SQL-Retail-Sales-Analysis-Project
